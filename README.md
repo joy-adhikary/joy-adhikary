@@ -46,10 +46,3 @@
 | Junior Software Engineer | Adfinix | Jan 2023 – Jan 2024 |
 | Software Engineer Intern | Adfinix | Sep 2022 – Dec 2022 |
 | Competitive Programming Instructor | BUBT | Jan 2021 – Aug 2022 |
-
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joy-adhikary&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joy-adhikary&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
