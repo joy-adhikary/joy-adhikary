@@ -1,29 +1,55 @@
+<h1 align="center">Hi, I'm Joy Adhikary 👋</h1>
+<h3 align="center">Software Engineer @ Adfinix · Ad Tech (DSP / SSP) · Full-stack & Mobile SDKs</h3>
 
-## Hey , Hi , my name is **Joy Adhikary** . Welcome to my profile .
-
-
-I am a Self-motivated, creative, responsible, hardworking talented competitive programmer and software engineer at ADfinix Limited.
-- 🔭 Recently I Have completed my under graduation in **CSE** department from **BUBT**
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/joy-adhikary-7b44461b7//" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/https://www.linkedin.com/in/joy-adhikary-7b44461b7//" height="30" width="40" /></a>
-<a href="https://www.facebook.com/joy.adhikary.071" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/joy.adhikary.071" height="30" width="40" /></a>
-<a href="https://www.instagram.com/joy_aj.333/?hl=en/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/joy_aj.333/?hl=en/" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/spider_7x" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/spider_7x" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/karn_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="https://codeforces.com/profile/karn_" height="30" width="40" /></a>
-<a href="https://leetcode.com/joyadhikary/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/joyadhikary/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/joy-adhikary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://codeforces.com/profile/karn_"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+  <a href="https://leetcode.com/joyadhikary/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.codechef.com/users/spider_7x"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/></a>
 </p>
-<p> </p>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=joy-adhikary)](https://github.com/ryo-ma/github-profile-trophy)
+---
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joy-adhikary)](https://github.com/anuraghazra/github-readme-stats)
+### 🧑‍💻 About me
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=joy-adhikary&show_icons=true)  
+- 🚀 **4.5+ years** building production software at **Adfinix**, Dhaka, Bangladesh
+- 📡 I build and own Adfinix's ad tech stack end to end: **9 production products**, including the Adfinix ad platform, its Android/iOS SDKs, the **Adsloft** DSP/SSP analytics SaaS and the **Aifinix** ad network dashboard
+- 🏆 Former competitive programmer and competitive programming instructor at BUBT
+- 🎓 B.Sc. in Computer Science & Engineering, **Bangladesh University of Business and Technology (BUBT)**, 2019–2023
 
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=joy-adhikary)  
+### 🛠️ Tech stack
 
-![GitHub metrics](https://metrics.lecoq.io/joy-adhikary)  
+- **Languages:** Go · TypeScript · JavaScript · Python · Kotlin · Java · C/C++
+- **Frontend & mobile:** Next.js · React · React Query · Zustand · Tailwind CSS · Flutter · Android/iOS SDKs
+- **Backend & data:** Django · Node.js · Kafka · PostgreSQL · ClickHouse · Redis
+- **DevOps & cloud:** Docker · Kubernetes · AWS · DigitalOcean · GitHub Actions
 
+<p>
+  <img src="https://skillicons.dev/icons?i=go,ts,js,python,kotlin,java,cpp,nextjs,react,tailwind,flutter,django,nodejs,kafka,postgres,redis,docker,kubernetes,aws,githubactions,linux&perline=11" alt="Tech stack"/>
+</p>
+
+### ⚡ Selected work
+
+- **Ad-serving engine (Go):** high-concurrency CPI / CPH / CPA pricing with exact real-time billing; Kafka consumers for real-time serving decisions, DSP user validation, cookie sync and ad exchange targeting
+- **Retargeting:** built audience retargeting (~20% ad revenue uplift) and delivered Adfinix's first retargeting campaign, published as a case study
+- **Aifinix dashboard (Next.js 15):** designed the front-end architecture and built ~80% of it, ~40× faster than the previous dashboard
+- **Adsloft (Next.js, TypeScript):** real-time DSP/SSP analytics dashboard built from scratch, ~40% more efficient data processing
+- **Mobile SDKs:** rewrote the Android & iOS SDKs, fixed 15+ critical reporting issues, added 20+ reporting features and viewability tracking; docs cut integration time ~35%
+- **Quality & performance:** 300+ case integration test suite (Go, Docker, PostgreSQL, ClickHouse) with GitHub Actions pipelines; API caching layer that cut external API overhead by 98%
+- **Rich-media automation:** cut creative production time ~90%, 1,400+ rich media creatives shipped
+
+### 💼 Experience
+
+| Role | Organization | Period |
+|---|---|---|
+| Software Engineer | Adfinix | Jan 2024 – Present |
+| Junior Software Engineer | Adfinix | Jan 2023 – Jan 2024 |
+| Software Engineer Intern | Adfinix | Sep 2022 – Dec 2022 |
+| Competitive Programming Instructor | BUBT | Jan 2021 – Aug 2022 |
+
+### 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joy-adhikary&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joy-adhikary&layout=compact&hide_border=true" alt="Top languages"/>
+</p>
