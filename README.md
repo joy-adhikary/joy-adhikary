@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Joy Adhikary 👋</h1>
-<h3 align="center">Software Engineer @ Adfinix · Ad Tech (DSP / SSP) · Full-stack & Mobile SDKs</h3>
+<h3 align="center">Software Engineer @ Adfinix · Ad Tech (DSP / SSP) · Ai-Driven Full-stack & Mobile Engineer </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/joy-adhikary/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
